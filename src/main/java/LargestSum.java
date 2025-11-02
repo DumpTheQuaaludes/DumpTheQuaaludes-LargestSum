@@ -9,7 +9,15 @@ public class LargestSum {
      * @param nums a list of ints.
      * @return the largest possible sum of separate numbers from nums.
      */
-    public int bigSum(List<Integer> nums){
-        return 0;
+    public int bigSum(List<Integer> nums)
+    {
+        nums.sort(null);
+
+        Integer highest_value = nums.get(nums.size() - 1);
+        nums.remove(nums.size() - 1);
+        Integer second_highest = nums.get(nums.size() - 1);
+        nums.remove(nums.size() - 1);
+
+        return highest_value + second_highest;
     }
 }
